@@ -5444,3 +5444,16 @@ a:focus-visible {
   .opportunities-section { grid-template-columns: .45fr 1.55fr; row-gap: 1.2rem }
   .opportunities-section .text-link { grid-column: 2; justify-self: start }
 }
+
+/* Closed job posting notice */
+.job-closed-notice {
+  background: var(--navy);
+  color: var(--white) !important;
+  max-width: none !important;
+  margin: 0 0 2rem !important;
+  padding: .9rem 1.2rem;
+  font-size: .86rem !important;
+  font-weight: 700;
+  line-height: 1.5 !important;
+  display: inline-block
+}
